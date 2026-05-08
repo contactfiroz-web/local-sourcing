@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS push_subscriptions (\n  id int AUTO_INCREMENT NOT NULL,\n  userId int NOT NULL UNIQUE,\n  subscription text NOT NULL,\n  createdAt timestamp NOT NULL DEFAULT (now()),\n  updatedAt timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n  CONSTRAINT push_subscriptions_id PRIMARY KEY (id)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2uXax5xZS2SpKGZ.05a3a9c5a66c --database ADbR5ZMpmniHyrnLAdvKXN --execute CREATE TABLE IF NOT EXISTS push_subscriptions (\n  id int AUTO_INCREMENT NOT NULL,\n  userId int NOT NULL UNIQUE,\n  subscription text NOT NULL,\n  createdAt timestamp NOT NULL DEFAULT (now()),\n  updatedAt timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n  CONSTRAINT push_subscriptions_id PRIMARY KEY (id)\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 166
+}

@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE `employer_profiles` ADD `phoneVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `employer_profiles` ADD `contactEmail` varchar(320);\nALTER TABLE `employer_profiles` ADD `emailVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `employer_profiles` ADD `languages` varchar(500);\nALTER TABLE `seeker_profiles` ADD `phone` varchar(30);\nALTER TABLE `seeker_profiles` ADD `phoneVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `seeker_profiles` ADD `contactEmail` varchar(320);\nALTER TABLE `seeker_profiles` ADD `emailVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `seeker_profiles` ADD `languages` varchar(500);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2uXax5xZS2SpKGZ.05a3a9c5a66c --database ADbR5ZMpmniHyrnLAdvKXN --execute ALTER TABLE `employer_profiles` ADD `phoneVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `employer_profiles` ADD `contactEmail` varchar(320);\nALTER TABLE `employer_profiles` ADD `emailVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `employer_profiles` ADD `languages` varchar(500);\nALTER TABLE `seeker_profiles` ADD `phone` varchar(30);\nALTER TABLE `seeker_profiles` ADD `phoneVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `seeker_profiles` ADD `contactEmail` varchar(320);\nALTER TABLE `seeker_profiles` ADD `emailVerified` boolean DEFAULT false NOT NULL;\nALTER TABLE `seeker_profiles` ADD `languages` varchar(500);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 7414
+}

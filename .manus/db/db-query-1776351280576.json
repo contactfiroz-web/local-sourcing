@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `job_listings` (`id` int AUTO_INCREMENT NOT NULL, `employerId` int NOT NULL, `title` varchar(255) NOT NULL, `description` text, `requirements` text, `payMin` int, `payMax` int, `payType` enum('hourly','salary','daily') DEFAULT 'hourly', `jobType` enum('full_time','part_time','temporary') DEFAULT 'full_time', `lat` float, `lng` float, `locationLabel` varchar(255), `stationName` varchar(255), `status` enum('active','paused','closed') NOT NULL DEFAULT 'active', `createdAt` timestamp NOT NULL DEFAULT (now()), `updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP, CONSTRAINT `job_listings_id` PRIMARY KEY(`id`))",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2uXax5xZS2SpKGZ.05a3a9c5a66c --database ADbR5ZMpmniHyrnLAdvKXN --execute CREATE TABLE `job_listings` (`id` int AUTO_INCREMENT NOT NULL, `employerId` int NOT NULL, `title` varchar(255) NOT NULL, `description` text, `requirements` text, `payMin` int, `payMax` int, `payType` enum('hourly','salary','daily') DEFAULT 'hourly', `jobType` enum('full_time','part_time','temporary') DEFAULT 'full_time', `lat` float, `lng` float, `locationLabel` varchar(255), `stationName` varchar(255), `status` enum('active','paused','closed') NOT NULL DEFAULT 'active', `createdAt` timestamp NOT NULL DEFAULT (now()), `updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP, CONSTRAINT `job_listings_id` PRIMARY KEY(`id`))",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 224
+}

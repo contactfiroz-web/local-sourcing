@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `messages` (`id` int AUTO_INCREMENT NOT NULL, `senderId` int NOT NULL, `receiverId` int NOT NULL, `jobId` int, `content` text NOT NULL, `isRead` boolean NOT NULL DEFAULT false, `createdAt` timestamp NOT NULL DEFAULT (now()), CONSTRAINT `messages_id` PRIMARY KEY(`id`))",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2uXax5xZS2SpKGZ.05a3a9c5a66c --database ADbR5ZMpmniHyrnLAdvKXN --execute CREATE TABLE `messages` (`id` int AUTO_INCREMENT NOT NULL, `senderId` int NOT NULL, `receiverId` int NOT NULL, `jobId` int, `content` text NOT NULL, `isRead` boolean NOT NULL DEFAULT false, `createdAt` timestamp NOT NULL DEFAULT (now()), CONSTRAINT `messages_id` PRIMARY KEY(`id`))",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 189
+}

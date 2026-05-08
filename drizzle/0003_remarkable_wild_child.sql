@@ -1,0 +1,20 @@
+CREATE TABLE `reviews` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`authorId` int NOT NULL,
+	`targetId` int NOT NULL,
+	`authorRole` enum('seeker','employer') NOT NULL,
+	`targetType` enum('seeker','employer') NOT NULL,
+	`ratingOverall` int NOT NULL,
+	`ratingManagement` int NOT NULL,
+	`ratingWorkLifeBalance` int NOT NULL,
+	`ratingPayBenefits` int NOT NULL,
+	`ratingTeamCulture` int NOT NULL,
+	`ratingGrowth` int NOT NULL,
+	`title` varchar(255),
+	`body` text,
+	`workplaceName` varchar(255),
+	`isAnonymous` boolean NOT NULL DEFAULT false,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,
+	CONSTRAINT `reviews_id` PRIMARY KEY(`id`)
+);

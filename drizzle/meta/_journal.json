@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1776351041787,
+      "tag": "0000_overconfident_fat_cobra",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1776351233339,
+      "tag": "0001_damp_living_mummy",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1776355689989,
+      "tag": "0002_mushy_blue_blade",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1776360947116,
+      "tag": "0003_remarkable_wild_child",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1776378061225,
+      "tag": "0004_eminent_the_enforcers",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1776398150589,
+      "tag": "0005_tan_charles_xavier",
+      "breakpoints": true
+    }
+  ]
+}

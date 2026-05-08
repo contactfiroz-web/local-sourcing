@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS `reviews` (\n  `id` int AUTO_INCREMENT NOT NULL,\n  `authorId` int NOT NULL,\n  `targetId` int NOT NULL,\n  `authorRole` enum('seeker','employer') NOT NULL,\n  `targetType` enum('seeker','employer') NOT NULL,\n  `ratingOverall` int NOT NULL,\n  `ratingManagement` int NOT NULL,\n  `ratingWorkLifeBalance` int NOT NULL,\n  `ratingPayBenefits` int NOT NULL,\n  `ratingTeamCulture` int NOT NULL,\n  `ratingGrowth` int NOT NULL,\n  `title` varchar(255),\n  `body` text,\n  `workplaceName` varchar(255),\n  `isAnonymous` boolean NOT NULL DEFAULT false,\n  `createdAt` timestamp NOT NULL DEFAULT (now()),\n  `updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n  CONSTRAINT `reviews_id` PRIMARY KEY(`id`)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2uXax5xZS2SpKGZ.05a3a9c5a66c --database ADbR5ZMpmniHyrnLAdvKXN --execute CREATE TABLE IF NOT EXISTS `reviews` (\n  `id` int AUTO_INCREMENT NOT NULL,\n  `authorId` int NOT NULL,\n  `targetId` int NOT NULL,\n  `authorRole` enum('seeker','employer') NOT NULL,\n  `targetType` enum('seeker','employer') NOT NULL,\n  `ratingOverall` int NOT NULL,\n  `ratingManagement` int NOT NULL,\n  `ratingWorkLifeBalance` int NOT NULL,\n  `ratingPayBenefits` int NOT NULL,\n  `ratingTeamCulture` int NOT NULL,\n  `ratingGrowth` int NOT NULL,\n  `title` varchar(255),\n  `body` text,\n  `workplaceName` varchar(255),\n  `isAnonymous` boolean NOT NULL DEFAULT false,\n  `createdAt` timestamp NOT NULL DEFAULT (now()),\n  `updatedAt` timestamp NOT NULL DEFAULT (now()) ON UPDATE CURRENT_TIMESTAMP,\n  CONSTRAINT `reviews_id` PRIMARY KEY(`id`)\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 122
+}
